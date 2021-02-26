@@ -1,4 +1,4 @@
-<Activity mc:Ignorable="sap sap2010" x:Class="Execution_InteractiveExport" mva:VisualBasic.Settings="{x:Null}" sap:VirtualizedContainerService.HintSize="598,3130" sap2010:WorkflowViewState.IdRef="Execution_InteractiveExport_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:mva="clr-namespace:Microsoft.VisualBasic.Activities;assembly=System.Activities" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=mscorlib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=mscorlib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+<Activity mc:Ignorable="sap sap2010" x:Class="Execution_InteractiveExport" mva:VisualBasic.Settings="{x:Null}" sap:VirtualizedContainerService.HintSize="598,3221" sap2010:WorkflowViewState.IdRef="Execution_InteractiveExport_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:mva="clr-namespace:Microsoft.VisualBasic.Activities;assembly=System.Activities" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=mscorlib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=mscorlib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
   <TextExpression.NamespacesForImplementation>
     <sco:Collection x:TypeArguments="x:String">
       <x:String>System.Activities</x:String>
@@ -49,20 +49,20 @@
       <AssemblyReference>UiPath.Excel</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence sap2010:Annotation.AnnotationText="Explorer is used as the browser because Chrome is too restrictive when concerning the Lucy system and its autorizations" DisplayName="Execution_InteractiveExport" sap:VirtualizedContainerService.HintSize="558,3050" sap2010:WorkflowViewState.IdRef="Sequence_2">
+  <Sequence sap2010:Annotation.AnnotationText="Explorer is used as the browser because Chrome is too restrictive when concerning the Lucy system and its autorizations" DisplayName="Execution_InteractiveExport" sap:VirtualizedContainerService.HintSize="558,3141" sap2010:WorkflowViewState.IdRef="Sequence_2">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
         <x:Boolean x:Key="IsAnnotationDocked">False</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <ui:BrowserScope Browser="{x:Null}" SearchScope="{x:Null}" TimeoutMS="{x:Null}" UiBrowser="{x:Null}" BrowserType="Chrome" DisplayName="Attach LucyStar Web page " sap:VirtualizedContainerService.HintSize="536,2926" sap2010:WorkflowViewState.IdRef="BrowserScope_1" InformativeScreenshot="45af598d4329baabb7475d9f02a8a13d" Selector="&lt;html app='chrome.exe' title='Lucy - Validation' /&gt;">
+    <ui:BrowserScope Browser="{x:Null}" SearchScope="{x:Null}" TimeoutMS="{x:Null}" UiBrowser="{x:Null}" BrowserType="Chrome" DisplayName="Attach LucyStar Web page " sap:VirtualizedContainerService.HintSize="536,3017" sap2010:WorkflowViewState.IdRef="BrowserScope_1" InformativeScreenshot="45af598d4329baabb7475d9f02a8a13d" Selector="&lt;html app='chrome.exe' title='Lucy - Validation' /&gt;">
       <ui:BrowserScope.Body>
         <ActivityAction x:TypeArguments="x:Object">
           <ActivityAction.Argument>
             <DelegateInArgument x:TypeArguments="x:Object" Name="ContextTarget" />
           </ActivityAction.Argument>
-          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="522,2780" sap2010:WorkflowViewState.IdRef="Sequence_1">
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="522,2871" sap2010:WorkflowViewState.IdRef="Sequence_1">
             <Sequence.Variables>
               <Variable x:TypeArguments="x:Boolean" Name="iesDllWarning" />
             </Sequence.Variables>
@@ -168,13 +168,13 @@
               </sap:WorkflowViewStateService.ViewState>
             </ui:CommentOut>
             <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="500,91" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Opened Interactive Export&quot;]" />
-            <ui:BrowserScope Browser="{x:Null}" SearchScope="{x:Null}" TimeoutMS="{x:Null}" UiBrowser="{x:Null}" BrowserType="Chrome" DisplayName="Attach LucyStar page" sap:VirtualizedContainerService.HintSize="500,2015" sap2010:WorkflowViewState.IdRef="BrowserScope_2" InformativeScreenshot="4661d819081022ee0e34d87c76a16fe0" Selector="&lt;html app='chrome.exe' title='Lucy - Interactive' /&gt;">
+            <ui:BrowserScope Browser="{x:Null}" SearchScope="{x:Null}" TimeoutMS="{x:Null}" UiBrowser="{x:Null}" BrowserType="Chrome" DisplayName="Attach LucyStar page" sap:VirtualizedContainerService.HintSize="500,2106" sap2010:WorkflowViewState.IdRef="BrowserScope_2" InformativeScreenshot="4661d819081022ee0e34d87c76a16fe0" Selector="&lt;html app='chrome.exe' title='Lucy - Interactive' /&gt;">
               <ui:BrowserScope.Body>
                 <ActivityAction x:TypeArguments="x:Object">
                   <ActivityAction.Argument>
                     <DelegateInArgument x:TypeArguments="x:Object" Name="ContextTarget" />
                   </ActivityAction.Argument>
-                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="486,1869" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="486,1960" sap2010:WorkflowViewState.IdRef="Sequence_14">
                     <Sequence.Variables>
                       <Variable x:TypeArguments="x:Boolean" Name="hasLoadedInteractiveWeb" />
                       <Variable x:TypeArguments="x:Boolean" Name="hasLoadedFiles" />
@@ -220,8 +220,43 @@
                       </Sequence>
                     </While>
                     <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="464,91" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info" Message="[&quot;Loaded InteractiveWeb!&quot;]" />
-                    <ui:ClickImage ContinueOnError="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click 'docaltriutenti' button" sap:VirtualizedContainerService.HintSize="464,106" sap2010:WorkflowViewState.IdRef="ClickImage_3" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False">
-                      <ui:ClickImage.CursorPosition>
+                    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="464,51" sap2010:WorkflowViewState.IdRef="CommentOut_10">
+                      <ui:CommentOut.Body>
+                        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="336,230" sap2010:WorkflowViewState.IdRef="Sequence_19">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <ui:ClickImage ContinueOnError="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click 'docaltriutenti' button" sap:VirtualizedContainerService.HintSize="314,106" sap2010:WorkflowViewState.IdRef="ClickImage_3" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False">
+                            <ui:ClickImage.CursorPosition>
+                              <ui:CursorPosition Position="Center">
+                                <ui:CursorPosition.OffsetX>
+                                  <InArgument x:TypeArguments="x:Int32" />
+                                </ui:CursorPosition.OffsetX>
+                                <ui:CursorPosition.OffsetY>
+                                  <InArgument x:TypeArguments="x:Int32" />
+                                </ui:CursorPosition.OffsetY>
+                              </ui:CursorPosition>
+                            </ui:ClickImage.CursorPosition>
+                            <ui:ClickImage.Image>
+                              <ui:ImageTarget Image="{x:Null}" Accuracy="0.8" TargetImageBase64="iVBORw0KGgoAAAANSUhEUgAAADgAAAAwCAYAAABE1blzAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPoSURBVGhD3ZqJUcMwEEXphBJIB9ABdAAdQAfQAXQQOoAOkg4ogPsmAUK4b5Z5Gi9jjCJLskg8eTMeR7Il63u1q8OZ+Pz8lHE+Jr6+viT18fHxIf1+XzqdjpycnMjBwYHs7u7K8fGxOZMmv9vtyu3trbnfVk+KY0IScnNz8yPi4uJC7u7u5PHxUV5eXowI4Eya/IeHB3Ofiqd8apII7PV6sr29LdfX1/L8/JzlhkG5q6srUw/1paKSQLrXzs6OEZYShGJV6q9KtMDz83MjDEf+D6iX+nlOFaIEEiTwn2Fwf38vh4eHWSqcYIF0ybe3tyw1HHgevhlDkEDEjZKY53sLpJu8vr5mqdHA80O7q5dAHB1fqAOMrYydvpQKJFSnHgaqwjDiO4SUCmQ8+q+hIBZmQ7TLB6dAZhR1s56CFX1mPE6Bo46aZfgMHQMFMvGtq/UUrMiqxcVAgczun56eslR19vf3pd1uy9bWVpZTHdrHssuFVSBBZW9vL0tVZ3FxUebn52V5edmcZ2dnsyvVKQuCVoGMNSxWQ9nY2JC5uTlZWloyFtM8hOVZXV01B+AKa2trptz6+rrJC0HXnYOwCmSl7SpkAyFYhwbTDaenp81vzSvCdcCarVbL/EZ08WWUwXh4eXmZpf5iFXh6ehq8WtAGKzQW0QhQa+bhfl4E3TdPsZ4yaCftHYRVIPM9thVCKFqKhmMZDq7lwUrNZvPHwnlCBbITcHR0lKX+YhXIG39/f89Sfmi33NzclJWVlV+BBEGNRsPkz8zM/BLFb/Iphx9i9RBopysgWgWWhd4iWGJhYcEIRAzW4zfBg4CDCBqONdVXeQGImpqaMvdTjjyu2XzWhau9SSxIIzVQKDRycnLyT76Cxble9M98gPIhyoIhPogvacjPg0XKuhti8t1VoRzlfYjywZAoSvdi/GKWkj98g4V21djyUVE0ZBzEgrzt/IFVfC2A9RFZrMPWK2zQzuBxkEIhq+Yi+J2vQO71FWOD3YbgmQxzO98FpQ0CR36YcMF9+GIstJNvEIOwCoSqqwm6Ln7EuDfo4HoV6/F9I2o1AYTpuq8H8b3o9SCM9Yoe6r4n4zMZcAqEsd5Vg7HfFwXGxLHd2Vbq8G2C+bFr3mnDWyDEfsJKRczzgwQCQ8ewLcnzhvJ9UKG7Dssn8bnQbpknSiDg6ERX/XtIaqiX+kfyjV4hVLOaJmynhPoY51yrBF8qCVSYUeAjzA1jJ+hMnClPPbX5n0wRJr7M7nn7uuPMipttBd3j4UyafB3TCFyUK5s4x5BUoMLUjsbT1c7OzkyQYI3I1gJn0uRjMe5zreeq8i8C68SYCxT5BgFayb2nDOdMAAAAAElFTkSuQmCC" />
+                            </ui:ClickImage.Image>
+                            <ui:ClickImage.Target>
+                              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" Selector="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;section&amp;gt;section&amp;gt;section&amp;gt;span' idx='3' tag='SPAN' /&gt;" WaitForReady="INTERACTIVE" />
+                            </ui:ClickImage.Target>
+                          </ui:ClickImage>
+                        </Sequence>
+                      </ui:CommentOut.Body>
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                    </ui:CommentOut>
+                    <ui:Click DelayBefore="{x:Null}" DelayMS="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click 'docaltriutenti' button" sap:VirtualizedContainerService.HintSize="464,106" sap2010:WorkflowViewState.IdRef="Click_7" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False" SimulateClick="False">
+                      <ui:Click.CursorPosition>
                         <ui:CursorPosition Position="Center">
                           <ui:CursorPosition.OffsetX>
                             <InArgument x:TypeArguments="x:Int32" />
@@ -230,14 +265,11 @@
                             <InArgument x:TypeArguments="x:Int32" />
                           </ui:CursorPosition.OffsetY>
                         </ui:CursorPosition>
-                      </ui:ClickImage.CursorPosition>
-                      <ui:ClickImage.Image>
-                        <ui:ImageTarget Image="{x:Null}" Accuracy="0.8" TargetImageBase64="iVBORw0KGgoAAAANSUhEUgAAADgAAAAwCAYAAABE1blzAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPoSURBVGhD3ZqJUcMwEEXphBJIB9ABdAAdQAfQAXQQOoAOkg4ogPsmAUK4b5Z5Gi9jjCJLskg8eTMeR7Il63u1q8OZ+Pz8lHE+Jr6+viT18fHxIf1+XzqdjpycnMjBwYHs7u7K8fGxOZMmv9vtyu3trbnfVk+KY0IScnNz8yPi4uJC7u7u5PHxUV5eXowI4Eya/IeHB3Ofiqd8apII7PV6sr29LdfX1/L8/JzlhkG5q6srUw/1paKSQLrXzs6OEZYShGJV6q9KtMDz83MjDEf+D6iX+nlOFaIEEiTwn2Fwf38vh4eHWSqcYIF0ybe3tyw1HHgevhlDkEDEjZKY53sLpJu8vr5mqdHA80O7q5dAHB1fqAOMrYydvpQKJFSnHgaqwjDiO4SUCmQ8+q+hIBZmQ7TLB6dAZhR1s56CFX1mPE6Bo46aZfgMHQMFMvGtq/UUrMiqxcVAgczun56eslR19vf3pd1uy9bWVpZTHdrHssuFVSBBZW9vL0tVZ3FxUebn52V5edmcZ2dnsyvVKQuCVoGMNSxWQ9nY2JC5uTlZWloyFtM8hOVZXV01B+AKa2trptz6+rrJC0HXnYOwCmSl7SpkAyFYhwbTDaenp81vzSvCdcCarVbL/EZ08WWUwXh4eXmZpf5iFXh6ehq8WtAGKzQW0QhQa+bhfl4E3TdPsZ4yaCftHYRVIPM9thVCKFqKhmMZDq7lwUrNZvPHwnlCBbITcHR0lKX+YhXIG39/f89Sfmi33NzclJWVlV+BBEGNRsPkz8zM/BLFb/Iphx9i9RBopysgWgWWhd4iWGJhYcEIRAzW4zfBg4CDCBqONdVXeQGImpqaMvdTjjyu2XzWhau9SSxIIzVQKDRycnLyT76Cxble9M98gPIhyoIhPogvacjPg0XKuhti8t1VoRzlfYjywZAoSvdi/GKWkj98g4V21djyUVE0ZBzEgrzt/IFVfC2A9RFZrMPWK2zQzuBxkEIhq+Yi+J2vQO71FWOD3YbgmQxzO98FpQ0CR36YcMF9+GIstJNvEIOwCoSqqwm6Ln7EuDfo4HoV6/F9I2o1AYTpuq8H8b3o9SCM9Yoe6r4n4zMZcAqEsd5Vg7HfFwXGxLHd2Vbq8G2C+bFr3mnDWyDEfsJKRczzgwQCQ8ewLcnzhvJ9UKG7Dssn8bnQbpknSiDg6ERX/XtIaqiX+kfyjV4hVLOaJmynhPoY51yrBF8qCVSYUeAjzA1jJ+hMnClPPbX5n0wRJr7M7nn7uuPMipttBd3j4UyafB3TCFyUK5s4x5BUoMLUjsbT1c7OzkyQYI3I1gJn0uRjMe5zreeq8i8C68SYCxT5BgFayb2nDOdMAAAAAElFTkSuQmCC" />
-                      </ui:ClickImage.Image>
-                      <ui:ClickImage.Target>
-                        <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" Selector="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;section&amp;gt;section&amp;gt;section&amp;gt;span' idx='3' tag='SPAN' /&gt;" WaitForReady="INTERACTIVE" />
-                      </ui:ClickImage.Target>
-                    </ui:ClickImage>
+                      </ui:Click.CursorPosition>
+                      <ui:Click.Target>
+                        <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="160c13ae9a00f0e650499c17c7e41f4d" Selector="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;section&amp;gt;section&amp;gt;section&amp;gt;span' idx='3' tag='SPAN' /&gt;" WaitForReady="INTERACTIVE" />
+                      </ui:Click.Target>
+                    </ui:Click>
                     <Delay sap2010:Annotation.AnnotationText="PR 07/11/2019&#xA;Raised to 90s&#xA;&#xA;DP 17/02/2021&#xA;Reduced to 10s" Duration="00:00:10" sap:VirtualizedContainerService.HintSize="464,109" sap2010:WorkflowViewState.IdRef="Delay_1">
                       <sap:WorkflowViewStateService.ViewState>
                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
