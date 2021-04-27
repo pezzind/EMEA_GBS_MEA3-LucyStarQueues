@@ -5,7 +5,7 @@
   <mva:VisualBasic.Settings>
     <x:Null />
   </mva:VisualBasic.Settings>
-  <sap:VirtualizedContainerService.HintSize>476,4183</sap:VirtualizedContainerService.HintSize>
+  <sap:VirtualizedContainerService.HintSize>476,4263</sap:VirtualizedContainerService.HintSize>
   <sap2010:WorkflowViewState.IdRef>Execution_InteractivePivot_1</sap2010:WorkflowViewState.IdRef>
   <TextExpression.NamespacesForImplementation>
     <sco:Collection x:TypeArguments="x:String">
@@ -160,7 +160,7 @@
                 </ui:CursorPosition>
               </ui:Click.CursorPosition>
               <ui:Click.Target>
-                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="f3c3ee05-67d1-4b29-8c9e-b9fc5d2afa93" InformativeScreenshot="c3fd13aa75fa476d6a04a3a811585685" Selector="&lt;wnd app='excel.exe' cls='XLMAIN' title='*.xlsx - Excel' /&gt;&lt;uia cls='MsoCommandBar' idx='1' /&gt;&lt;uia cls='NetUIFieldListGroupBox' name='Company . CheckboxUnchecked' /&gt;&lt;uia cls='NetUIFieldListItem' name='Company . CheckboxUnchecked' /&gt;" WaitForReady="INTERACTIVE">
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="f3c3ee05-67d1-4b29-8c9e-b9fc5d2afa93" InformativeScreenshot="c3fd13aa75fa476d6a04a3a811585685" Selector="&lt;wnd app='excel.exe' cls='XLMAIN' title='*' /&gt;&lt;uia cls='MsoCommandBar' idx='1' /&gt;&lt;uia cls='NetUIFieldListGroupBox' name='Company . CheckboxUnchecked' /&gt;&lt;uia cls='NetUIFieldListItem' name='Company . CheckboxUnchecked' /&gt;" WaitForReady="INTERACTIVE">
                   <ui:Target.TimeoutMS>
                     <InArgument x:TypeArguments="x:Int32" />
                   </ui:Target.TimeoutMS>
