@@ -12,7 +12,7 @@
   <mva:VisualBasic.Settings>
     <x:Null />
   </mva:VisualBasic.Settings>
-  <sap:VirtualizedContainerService.HintSize>622,1718</sap:VirtualizedContainerService.HintSize>
+  <sap:VirtualizedContainerService.HintSize>1156,1834</sap:VirtualizedContainerService.HintSize>
   <sap2010:WorkflowViewState.IdRef>SendMail_1</sap2010:WorkflowViewState.IdRef>
   <TextExpression.NamespacesForImplementation>
     <sco:Collection x:TypeArguments="x:String">
@@ -90,7 +90,7 @@
       <AssemblyReference>UiPath.Mail.Activities.Design</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="Send mail on exception" sap:VirtualizedContainerService.HintSize="632,1653" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="Send mail on exception" sap:VirtualizedContainerService.HintSize="632,1769" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:String" Name="mailServer" />
       <Variable x:TypeArguments="x:Int32" Name="mailPort" />
@@ -102,17 +102,17 @@
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <ui:GetRobotAsset TimeoutMS="{x:Null}" AssetName="mea3.emea.mail.server" DisplayName="Get mail server" sap:VirtualizedContainerService.HintSize="590,79" sap2010:WorkflowViewState.IdRef="GetRobotAsset_1">
+    <ui:GetRobotAsset TimeoutMS="{x:Null}" AssetName="emea.mail.server" DisplayName="Get mail server" sap:VirtualizedContainerService.HintSize="590,137" sap2010:WorkflowViewState.IdRef="GetRobotAsset_1">
       <ui:GetRobotAsset.Value>
         <OutArgument x:TypeArguments="x:String">[mailServer]</OutArgument>
       </ui:GetRobotAsset.Value>
     </ui:GetRobotAsset>
-    <ui:GetRobotAsset TimeoutMS="{x:Null}" AssetName="mea3.emea.mail.server.port" DisplayName="Get mail port" sap:VirtualizedContainerService.HintSize="590,79" sap2010:WorkflowViewState.IdRef="GetRobotAsset_2">
+    <ui:GetRobotAsset TimeoutMS="{x:Null}" AssetName="emea.mail.server.port" DisplayName="Get mail port" sap:VirtualizedContainerService.HintSize="590,137" sap2010:WorkflowViewState.IdRef="GetRobotAsset_2">
       <ui:GetRobotAsset.Value>
         <OutArgument x:TypeArguments="x:Int32">[mailPort]</OutArgument>
       </ui:GetRobotAsset.Value>
     </ui:GetRobotAsset>
-    <ui:GetRobotCredential TimeoutMS="{x:Null}" AssetName="mea3.emea.mail.server.credentials" DisplayName="Get mail credentials" sap:VirtualizedContainerService.HintSize="590,79" sap2010:WorkflowViewState.IdRef="GetRobotCredential_1" Password="[mailPwd]" Username="[mailUser]" />
+    <ui:GetRobotCredential TimeoutMS="{x:Null}" AssetName="emea.mail.server.credentials" DisplayName="Get mail credentials" sap:VirtualizedContainerService.HintSize="590,79" sap2010:WorkflowViewState.IdRef="GetRobotCredential_1" Password="[mailPwd]" Username="[mailUser]" />
     <TryCatch DisplayName="Try catch" sap:VirtualizedContainerService.HintSize="590,1204" sap2010:WorkflowViewState.IdRef="TryCatch_1">
       <TryCatch.Try>
         <Sequence sap:VirtualizedContainerService.HintSize="552,977" sap2010:WorkflowViewState.IdRef="Sequence_4">
