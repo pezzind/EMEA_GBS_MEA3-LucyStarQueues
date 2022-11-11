@@ -6,7 +6,7 @@
   <mva:VisualBasic.Settings>
     <x:Null />
   </mva:VisualBasic.Settings>
-  <sap:VirtualizedContainerService.HintSize>1050,2351</sap:VirtualizedContainerService.HintSize>
+  <sap:VirtualizedContainerService.HintSize>1152,2667</sap:VirtualizedContainerService.HintSize>
   <sap2010:WorkflowViewState.IdRef>Login_LucyStar_1</sap2010:WorkflowViewState.IdRef>
   <TextExpression.NamespacesForImplementation>
     <sco:Collection x:TypeArguments="x:String">
@@ -33,6 +33,10 @@
       <x:String>UiPath.Core.Activities</x:String>
       <x:String>System.Security</x:String>
       <x:String>System.Net</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Runtime.InteropServices</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Activities.DynamicUpdate</x:String>
     </sco:Collection>
   </TextExpression.NamespacesForImplementation>
   <TextExpression.ReferencesForImplementation>
@@ -58,9 +62,10 @@
       <AssemblyReference>UiPath.Mail</AssemblyReference>
       <AssemblyReference>Microsoft.VisualStudio.Services.Common</AssemblyReference>
       <AssemblyReference>System.ComponentModel.Composition</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence sap2010:Annotation.AnnotationText="Logs into LucyStar system. Variables with credentials are in Main workflow. If the system is unavailable/the credentials are wrong or expired, the robot will stop its execution." DisplayName="Login_LucyStar" sap:VirtualizedContainerService.HintSize="1060,2286" sap2010:WorkflowViewState.IdRef="Sequence_3">
+  <Sequence sap2010:Annotation.AnnotationText="Logs into LucyStar system. Variables with credentials are in Main workflow. If the system is unavailable/the credentials are wrong or expired, the robot will stop its execution." DisplayName="Login_LucyStar" sap:VirtualizedContainerService.HintSize="1060,2602" sap2010:WorkflowViewState.IdRef="Sequence_3">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:String" Name="lsUser" />
       <Variable x:TypeArguments="ss:SecureString" Name="lsPwd" />
@@ -82,26 +87,26 @@
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
     </ui:CloseApplication>
-    <ui:OpenBrowser CommunicationMethod="{x:Null}" UiBrowser="{x:Null}" BrowserType="Chrome" DisplayName="Open Chrome" Hidden="False" sap:VirtualizedContainerService.HintSize="1018,1929" sap2010:WorkflowViewState.IdRef="OpenBrowser_1" NewSession="True" Private="False" Url="[in_URL]">
+    <ui:OpenBrowser CommunicationMethod="{x:Null}" UiBrowser="{x:Null}" BrowserType="Chrome" DisplayName="Open Chrome" Hidden="False" sap:VirtualizedContainerService.HintSize="1018,2245" sap2010:WorkflowViewState.IdRef="OpenBrowser_1" NewSession="True" Private="False" Url="[in_URL]">
       <ui:OpenBrowser.Body>
         <ActivityAction x:TypeArguments="x:Object">
           <ActivityAction.Argument>
             <DelegateInArgument x:TypeArguments="x:Object" Name="ContextTarget" />
           </ActivityAction.Argument>
-          <Sequence sap:VirtualizedContainerService.HintSize="984,1828" sap2010:WorkflowViewState.IdRef="Sequence_7">
+          <Sequence sap:VirtualizedContainerService.HintSize="984,2144" sap2010:WorkflowViewState.IdRef="Sequence_7">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
             <ui:MaximizeWindow Window="{x:Null}" DisplayName="Maximize Window" sap:VirtualizedContainerService.HintSize="942,22" sap2010:WorkflowViewState.IdRef="MaximizeWindow_1" />
-            <ui:WindowScope ApplicationWindow="{x:Null}" SearchScope="{x:Null}" TimeoutMS="{x:Null}" Window="{x:Null}" DisplayName="Attach LucyStar" sap:VirtualizedContainerService.HintSize="942,1674" sap2010:WorkflowViewState.IdRef="WindowScope_2" InformativeScreenshot="32ac030353586279b9e565034697e52b" Selector="&lt;html app='chrome.exe' title='Lucystar' /&gt;">
+            <ui:WindowScope ApplicationWindow="{x:Null}" SearchScope="{x:Null}" TimeoutMS="{x:Null}" Window="{x:Null}" DisplayName="Attach LucyStar" sap:VirtualizedContainerService.HintSize="942,1990" sap2010:WorkflowViewState.IdRef="WindowScope_2" InformativeScreenshot="32ac030353586279b9e565034697e52b" Selector="&lt;html app='chrome.exe' title='Lucystar' /&gt;">
               <ui:WindowScope.Body>
                 <ActivityAction x:TypeArguments="x:Object">
                   <ActivityAction.Argument>
                     <DelegateInArgument x:TypeArguments="x:Object" Name="ContextTarget" />
                   </ActivityAction.Argument>
-                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="908,1528" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="908,1844" sap2010:WorkflowViewState.IdRef="Sequence_6">
                     <Sequence.Variables>
                       <Variable x:TypeArguments="x:Boolean" Name="isLoaded" />
                     </Sequence.Variables>
@@ -149,9 +154,9 @@
                         </scg:Dictionary>
                       </sap:WorkflowViewStateService.ViewState>
                     </ui:CommentOut>
-                    <If Condition="[isLoaded = true]" sap:VirtualizedContainerService.HintSize="866,1199" sap2010:WorkflowViewState.IdRef="If_4">
+                    <If Condition="[isLoaded = true]" sap:VirtualizedContainerService.HintSize="866,1515" sap2010:WorkflowViewState.IdRef="If_4">
                       <If.Then>
-                        <Sequence DisplayName="Login Sequence" sap:VirtualizedContainerService.HintSize="621,1042" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                        <Sequence DisplayName="Login Sequence" sap:VirtualizedContainerService.HintSize="621,1358" sap2010:WorkflowViewState.IdRef="Sequence_5">
                           <Sequence.Variables>
                             <Variable x:TypeArguments="x:Boolean" Name="isWrong" />
                           </Sequence.Variables>
@@ -199,14 +204,37 @@
                               </ui:Target>
                             </ui:Click.Target>
                           </ui:Click>
-                          <ui:ImageFound DisplayName="Check error message existance" Found="[isWrong]" sap:VirtualizedContainerService.HintSize="579,106" sap2010:WorkflowViewState.IdRef="ImageFound_2">
-                            <ui:ImageFound.Image>
-                              <ui:ImageTarget Image="{x:Null}" Accuracy="0.5" Profile="Basic" TargetImageBase64="iVBORw0KGgoAAAANSUhEUgAAAH0AAAAjCAYAAAC5BAWiAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAK1SURBVHhe7ZcxTiwxDIafuMY7CJdZiTvMJbZciZqaAoly2y0ptuIKXII2JHGc2BM7M4N2Baxd/NISJ84ff05G/JteP4PLlhy6QTl0g3LoBuXQDcqhG5RDNyiHblAO3aAcukE5dIPaAP0jHO//h/c7Wae9tOY29byLZ75/CY9C7C9oO/TdWx/bH0yBd+hFuRBK7Nbk0Iu6Qjy9hPPwE9B/LtbGH6eH+PchPNe50hisP08fszktH41Nr2/hdPcQjhO8Wu/p9xPE8tlwXTzjcRX0lI+vo/Ozl13MhWfMddU9jL3DWU9Tq/no1b0Q9FmsAKcbg2k8hJArfyJWxnP+VpA6n41B0dEDgCPx4rEVDyHxZoJ1bawWfwi95CL+tTx942keRt6l8+u6CHQ8ALuJ86KwRoDD8QNTbYyXJjhHf7XRcpOU4rG9m8A3FljYU1xX6jCAzvOieP41c7JWedfZSNoOPRropXcYmGtz0Xx9MpXirYrjIRPg+JuOdXHJo9CIrLi0cYhybhW6DoB6ynXpcmgelrzDnvol4brYN52pGGKghY6dN8Q89zBOgKRi5rxpLBcSvNa9FHhL0Pltmo0vQae+qb4Ffcn7L4Au3gQBOhUC1ox38Zwv3YDkq9wEHNtjrKwf3hYcv/5Np9oGfcn7j0OXDSA0DXoSff4k8XjZZ3eI33IsHhTtHJuAFVRpOPCEUIWCi+tKHVToWlPwuqyGvsq7XHNN17vp9IYU4+2mFjjUJDvcUhyEjUQ9wd59AWCc3JiSr80TCl7XtbPUPQfQMRf1xSFtgB617P0XQK9z08GzkuF5IcrfRNz0UjwqP31SIwjPYY21fLy4csGTsJGyIqhv/Z9OL0HUFuhJY+9Xg+66FTl0g3LoBuXQDcqhG5RDNyiHblAO3aAcukE5dINy6Abl0M3pM3wBJ1pWQ12fDsAAAAAASUVORK5CYII=" />
-                            </ui:ImageFound.Image>
-                            <ui:ImageFound.Target>
-                              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="557805d7-ff52-4de6-9677-e8fb90734ed3" TimeoutMS="3000" WaitForReady="INTERACTIVE" />
-                            </ui:ImageFound.Target>
-                          </ui:ImageFound>
+                          <ui:UiElementExists DisplayName="Check error message existance" Exists="[isWrong]" sap:VirtualizedContainerService.HintSize="579,106" sap2010:WorkflowViewState.IdRef="UiElementExists_2">
+                            <ui:UiElementExists.Target>
+                              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="97c7f720-a55b-4850-ad39-fc84dea38cbd" InformativeScreenshot="5f1173367b321b28e37264f5f1af2c81" Selector="&lt;webctrl aaname='Password error' parentid='root' tag='DIV' /&gt;">
+                                <ui:Target.TimeoutMS>
+                                  <InArgument x:TypeArguments="x:Int32" />
+                                </ui:Target.TimeoutMS>
+                                <ui:Target.WaitForReady>
+                                  <InArgument x:TypeArguments="ui:WaitForReady" />
+                                </ui:Target.WaitForReady>
+                              </ui:Target>
+                            </ui:UiElementExists.Target>
+                          </ui:UiElementExists>
+                          <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="579,276" sap2010:WorkflowViewState.IdRef="CommentOut_2">
+                            <ui:CommentOut.Body>
+                              <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="376,198" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <ui:ImageFound DisplayName="Check error message existance" Found="[isWrong]" sap:VirtualizedContainerService.HintSize="334,106" sap2010:WorkflowViewState.IdRef="ImageFound_2">
+                                  <ui:ImageFound.Image>
+                                    <ui:ImageTarget Image="{x:Null}" Accuracy="0.5" Profile="Basic" TargetImageBase64="iVBORw0KGgoAAAANSUhEUgAAAJAAAAAkCAYAAABmHbPbAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAALWSURBVHhe7Zg/TuwwEIefuMY7CJdZiTvkEluuRE1NgUS57ZYUW3EFLkEb/G/smWTsOBnt4xF+xSeBJ3bGM58dxJ/h9XMEYCsQCJiAQMAEBAImIBAwAYGACQgETEAgYAICARMQCJiAQMDEjQT6GM/3f8f3O53LUZuzT54Pbs/3L+OjEtsDtxXo8DaPHU+/SiIItImGQI5Q1Epsb0CgTXQIxIv69DJem5+5+SexN/44PLjfT+NzflYbi/Ovw8fkmbIejw2vb+Pl7mE8D/E2ffc/P8VY2BvNc3s8dwnk15Pz+PMhl4Nbi/YY6lrPoZ173OtlKDW3fA2+QaBJLMnDNxELQAVR1gqfwc54WL8UNz8vxmIDKYcoAYunHEsjqOFSzDivjOVGNgVKa7H8a+vMJa7l0Mpd2/92/rlAVAxxQ0wLLKSKhZLF46yMJ6GuLr8sbRAuNUK8uxDzpmYp71TnpTo0BJLrEnL9nmcCXbnXe7OF2wrkNjOnbn7caHmWCpE/C5VGdMWpYF4W9zMfm8W1HBWpRaO4hIywdlWgejN5TqEuszVqOSzlHt9ZP3Dr+Ja/gQRpc0Ia5SRN5Zqu3Yyz5vrGhHX9WGhKzDW/qyLCkkDylE/GlwTieXM2CbSU+84EUk+oIhCHZKkVYRYP6/mT6fNKJ5TGjhRL85unmMZvfwNx1gm0lPuuBNI3QwLUBPLwK15DxtN7Dif3tw81Ijbg6oQSzanIG3MiQZTmqfNSHaoC1QSTdekWqCt3veZb+T9uIH5yUxHKDZIazTcsCrUUj5CUPKf47nkx4zg7yWm98pzSvDyv7CW/syEQrcXzkg1fIZBjOfedCZSf9UUM+M1Pi5p+Z8gCLMUd4XrXpFKu/Bwr68lG6c3zkJQB1/RN/wfiB8qxRiBPO/cfIRD4LUAgYAICARMQCJiAQMAEBAImIBAwAYGACQgETEAgYAICARMQCJiAQMDA5/gFc1sRDelSRfUAAAAASUVORK5CYII=" />
+                                  </ui:ImageFound.Image>
+                                  <ui:ImageFound.Target>
+                                    <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="557805d7-ff52-4de6-9677-e8fb90734ed3" Selector="&lt;webctrl aaname='Password error' parentid='root' tag='DIV' /&gt;" TimeoutMS="3000" WaitForReady="INTERACTIVE" />
+                                  </ui:ImageFound.Target>
+                                </ui:ImageFound>
+                              </Sequence>
+                            </ui:CommentOut.Body>
+                          </ui:CommentOut>
                           <If sap2010:Annotation.AnnotationText="If the previous activity returns true, the workflow will be interrupted as the credentials are wrong" Condition="[isWrong = true]" sap:VirtualizedContainerService.HintSize="579,248" sap2010:WorkflowViewState.IdRef="If_3">
                             <sap:WorkflowViewStateService.ViewState>
                               <scg:Dictionary x:TypeArguments="x:String, x:Object">
